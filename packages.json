@@ -82,5 +82,9 @@
     {
         "package": "fnware",
         "url": "https://github.com/DyfanJones/fnware"
+    },
+    {
+        "package": "hegel",
+        "url": "https://github.com/DyfanJones/hegel-r"
     }
 ]
